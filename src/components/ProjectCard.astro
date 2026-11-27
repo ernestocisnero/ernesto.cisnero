@@ -11,6 +11,7 @@ interface Props {
   result: string;
   tags: string[];
   caseStudyHref: string;
+  appLinkHref: string
   appStoreHref: string;
 }
 
@@ -23,6 +24,7 @@ const {
   result,
   tags,
   caseStudyHref,
+  appLinkHref,
   appStoreHref,
 } = Astro.props;
 ---
@@ -68,7 +70,6 @@ const {
     </ul>
 
     <div class="actions">
-      <!-- Replace with Apple's official "Download on the App Store" badge from their marketing resources. -->
       <a href={appStoreHref} target="_blank" rel="noopener noreferrer">
         <img
           alt="Download on the App Store"
@@ -76,9 +77,14 @@ const {
           height="40"
         />
       </a>
+      <a class="study" href={appLinkHref} target="_blank" rel="noopener noreferrer">
+        Go to Rootizen
+      </a>
+
       <a class="study" href={caseStudyHref}>
         Read the case study &rarr;
       </a>
+
     </div>
   </div>
 
