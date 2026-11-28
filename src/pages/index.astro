@@ -29,7 +29,7 @@ const appStoreUrl = 'https://apps.apple.com/app/6824361963';
 
   <!-- Work -->
   <section id="work" class="container work">
-    <h2 class="eyebrow">Featured work</h2>
+    <h2 class="eyebrow green">Featured work</h2>
     <ProjectCard
       name="Rootizen"
       kind="U.S. citizenship study app"
@@ -46,13 +46,12 @@ const appStoreUrl = 'https://apps.apple.com/app/6824361963';
 
   <!-- About -->
   <section id="about" class="container about">
-    <h2 class="eyebrow">About</h2>
+    <h2 class="eyebrow green">About</h2>
     <div class="about-body">
       <p class="about-lead">
-        I'm an iOS developer who cares about how an app feels in the hand, not just whether it
-        works. My goal is to create apps that are simple, intuitive and delightful to use. Prioritizing the apple native experience.
+        I'm an automation and controls engineer passionate about the Apple ecosystem and software development. Building apps that are simple, intuitive, and delightful, always putting the native Apple experience first.
       </p>
-      <p class="eyebrow green"><strong>Now building:</strong> Tripbound - A travel planning app for iOS.</p>
+      <p class="eyebrow blue"><strong>Now building:</strong> Tripbound - A travel planning app for iOS.</p>
     </div>
   </section>
 
@@ -83,6 +82,10 @@ const appStoreUrl = 'https://apps.apple.com/app/6824361963';
   .green {
     color: var(--green-ink);
   }
+
+  .blue{
+    color: var(--blue);
+  }
   h1 {
     max-width: 760px;
     font-size: clamp(36px, 6vw, 56px);
@@ -112,10 +115,10 @@ const appStoreUrl = 'https://apps.apple.com/app/6824361963';
     display: flex;
     flex-wrap: wrap;
     gap: 32px 64px;
-    padding-block: 88px 24px;
+    padding-block: 88px;
   }
   .about .eyebrow {
-    flex: 0 1 240px;
+    flex: 0 1;
   }
   .about-body {
     flex: 1 1 400px;
@@ -139,7 +142,6 @@ const appStoreUrl = 'https://apps.apple.com/app/6824361963';
   }
 
   .contact {
-    margin-top: 64px;
     padding: 56px 48px;
     background: var(--dark);
     border-radius: var(--radius-lg);

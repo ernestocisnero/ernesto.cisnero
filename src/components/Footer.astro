@@ -4,10 +4,15 @@ const year = new Date().getFullYear();
 
 <footer class="container footer">
   <span>&copy; {year} Ernesto Cisnero</span>
+
+  <span>Built with care in SwiftUI-minded simplicity</span>
 </footer>
 
 <style>
   .footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
     padding-block: 40px 48px;
     font-size: 14px;
     color: var(--muted);
